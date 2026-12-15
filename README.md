@@ -12,5 +12,5 @@
  
 <p align="center">
   <a href="https://leetcode.com/u/hoaminzibfgb"><img src="https://img.shields.io/badge/LeetCode-hoaminzibfgb-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-  <a href="https://codeforces.com/profile/CF_HANDLE"><img src="https://img.shields.io/badge/Codeforces-CF_HANDLE-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+  <a href="https://codeforces.com/profile/CF_HANDLE"><img src="https://img.shields.io/badge/Codeforces-hoamzzzzz-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
 </p>
